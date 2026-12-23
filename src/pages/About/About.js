@@ -53,8 +53,7 @@ const MILESTONES = [
     description: {
       sv: 'Jag tog examen som dataingenjör och fick pris och stipendium av Science Park för mitt examensarbete om teckenspråksigenkänning.\n\nEfter att ha hälsat på min bror på en hälsa-på-dag i militären kände jag att det kanske var något för mig också. Jag bestämde mig för att testa.',
       en: 'I graduated as a computer engineer and received an award and scholarship from Science Park for my thesis on sign language recognition.\n\nAfter visiting my brother on a family day at the military, I felt it might be something for me too. I decided to give it a try.'
-    },
-    image: '/images/2024.jpg'
+    }
   },
   {
     year: 2025,
