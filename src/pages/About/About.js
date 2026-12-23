@@ -68,11 +68,11 @@ const MILESTONES = [
   },
   {
     year: 2026,
-    label: { sv: 'Nästa steg', en: 'Next step' },
-    location: '?',
+    label: { sv: 'Saab', en: 'Saab' },
+    location: 'Jönköping',
     description: {
-      sv: 'Värnplikten avslutas sommaren 2026. Vad som händer sen vet jag inte riktigt ännu, inte heller var. Men jag ser fram emot att fortsätta min karriär som dataingenjör, gärna med inslag av Försvarsmakten.',
-      en: 'Military service ends in summer 2026. What happens after that, I don\'t really know yet, nor where. But I look forward to continuing my career as a computer engineer, preferably with elements of the Swedish Armed Forces.'
+      sv: 'Efter värnplikten tog jag anställning som systemingenjör på Saab inom R&D. Där försöker jag också använda mig av AI-utveckling i arbetet.',
+      en: 'After my military service, I took a position as a systems engineer at Saab within R&D. There, I also try to make use of AI-driven development in my work.'
     }
   }
 ];
