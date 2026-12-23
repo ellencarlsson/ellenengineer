@@ -70,8 +70,8 @@ const MILESTONES = [
     label: { sv: 'Saab', en: 'Saab' },
     location: 'Jönköping',
     description: {
-      sv: 'Efter värnplikten tog jag anställning som systemingenjör på SAAB på en R&D-avdelning. Det jag tycker är roligast är att se var i processerna man skulle kunna använda sig utav AI för att komma snabbare fram och bli mer effektiv i arbetet.',
-      en: 'After my military service, I took a position as a systems engineer at SAAB in an R&D department. What I enjoy most is finding where in the processes AI could be used to get there faster and work more efficiently.'
+      sv: 'Efter värnplikten tog jag anställning som systemingenjör på SAAB på en R&D-avdelning. Det jag tycker är roligast är att se var i processerna man skulle kunna använda sig utav AI för att komma snabbare fram i utvecklingen och bli mer effektiv i arbetet.',
+      en: 'After my military service, I took a position as a systems engineer at SAAB in an R&D department. What I enjoy most is finding where in the processes AI could be used to speed up development and work more efficiently.'
     }
   }
 ];
